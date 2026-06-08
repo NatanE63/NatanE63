@@ -52,5 +52,5 @@ I'm a Full-Stack Developer based in Warsaw, building scalable web applications w
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NatanE63&layout=compact&hide_border=true&bg_color=00000000&title_color=0A66C2&text_color=555" alt="Top Languages" />
 </p>
 <p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NatanE63&hide_border=true&background=00000000&ring=0A66C2&fire=0A66C2&currStreakLabel=555&sideLabels=555&sideNums=555&currStreakNum=0A66C2&dates=999" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=NatanE63&hide_border=true&background=00000000&ring=0A66C2&fire=0A66C2&currStreakLabel=555&sideLabels=555&sideNums=555&currStreakNum=0A66C2&dates=999" alt="GitHub Streak" />
 </p>
